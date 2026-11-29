@@ -12,7 +12,7 @@ module tb_RISCV_gpio;
     parameter CLK_FREQ    = 50000000;
     parameter BAUDRATE    = 1000000;
     parameter C_SCK_RATIO = 50;
-    parameter HEX_FILE    = "../Testbench/intruction/gpio_test.hex";
+    parameter HEX_FILE    = "D:/ChuyendeViMach_1/Project_SoC_PD/Testbench/instruction/gpio_test.hex";
     parameter MAX_CYC     = 5000;
 
     // Clock 50 MHz (chu ky 20 ns)
